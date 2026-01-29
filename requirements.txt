@@ -1,0 +1,33 @@
+# Core LangChain framework for RAG and document processing
+langchain
+langchain-openai
+
+# Unstructured data loader for markdown and other document formats
+unstructured
+
+# Vector database for storing and retrieving document embeddings
+chromadb
+
+# OpenAI API client for LLM access and embeddings generation
+openai
+
+# Token counting for OpenAI models to track usage
+tiktoken
+
+# File type detection and processing (required for unstructured)
+python-magic-bin
+
+# Progress bar utility for visual feedback on long-running operations
+tqdm
+
+# LangChain vector store integration for Chroma
+langchain-chroma
+
+# Sentence transformer models for semantic similarity and document reranking
+sentence_transformers
+
+# Gradio web interface for interactive chatbot (required for gradio_query.py)
+gradio
+
+# Environment variable management for secure credential handling
+python-dotenv
